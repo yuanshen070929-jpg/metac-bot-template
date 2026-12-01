@@ -2,8 +2,12 @@ name: Forecast on new AI tournament questions
 
 on:
   workflow_dispatch:
-  schedule:
-    - cron: "6,26,46 * * * *" # every 20 min, off the hour. Already-forecast questions are skipped, so idle runs cost nothing.
+  # PAUSED on 2026-12-01 until the Spring 2027 season.
+  # To resume: delete the two "#" below so the schedule is back, and make that edit
+  # in the GitHub web editor while signed in as yuanshen070929-jpg. A schedule last
+  # edited from a bot account does not fire (see README / handover notes).
+  # schedule:
+  #   - cron: "6,26,46 * * * *" # every 20 min, off the hour. Already-forecast questions are skipped, so idle runs cost nothing.
 
 # Never run two forecasting jobs at once.
 concurrency:
